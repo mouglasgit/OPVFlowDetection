@@ -1,0 +1,33 @@
+# Model weights - hosted on Google Drive, see README
+*.pth
+*.pt
+*.onnx
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors / IDEs
+.project
+.pydevproject
+.settings/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Inference outputs
+out/
+results_videos/
