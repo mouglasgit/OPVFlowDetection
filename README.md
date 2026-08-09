@@ -204,7 +204,7 @@ weights/                   # download target for the checkpoints
 
 ## Citation
 
-The paper is under review. Please update this entry once the DOI is assigned.
+The paper is under review.
 
 ```bibtex
 @article{gomes_opvflow,
@@ -212,8 +212,7 @@ The paper is under review. Please update this entry once the DOI is assigned.
              Using Oriented Point Detection with Optical Flow and LSTM},
   author  = {Gomes, Mouglas E. Nas{\'a}rio and
              de-Mattos-Neto, Paulo S. Gomes and
-             Morais, B{\'a}rbara S.},
-  note    = {Under review}
+             Morais, B{\'a}rbara S.}
 }
 ```
 
